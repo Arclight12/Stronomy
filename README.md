@@ -51,9 +51,9 @@ project/
 ├── notebooks/
 │   ├── 01_baseline_eda_preprocessing.ipynb
 │   ├── individual_experiments/  # Dedicated notebooks for each resampling strategy
-│   │   ├── member1_smote_xgboost.ipynb
+│   │   ├── member1_tomek_logreg.ipynb
 │   │   ├── member2_borderline_svm.ipynb
-│   │   └── member3_adasyn_balancedrf.ipynb
+│   │   └── member3_smoteenn_xgboost.ipynb
 │   └── 99_final_comparative_analysis.ipynb
 ├── src/                         # Reusable Python modules
 │   ├── preprocessing.py
@@ -76,9 +76,9 @@ The project explores different resampling philosophies coupled with appropriate 
 
 | Pipeline | Sampling Philosophy | Model Philosophy |
 | -------- | ------------------- | ---------------- |
-| **SMOTE + XGBoost** | Synthetic minority enrichment | Nonlinear boosted learning |
-| **Borderline-SMOTE + SVM** | Boundary-focused recovery | Margin optimization |
-| **ADASYN + Balanced RF** | Adaptive difficult-region focus | Ensemble robustness |
+| **Tomek Links + LogReg** | Pure Undersampling (Boundary Cleaning) | Linear boundary |
+| **Borderline-SMOTE + SVM** | Pure Oversampling (Boundary Enrichment) | Margin optimization |
+| **SMOTEENN + XGBoost** | Hybrid (Balance + Aggressive Cleaning) | Nonlinear boosted ensemble |
 
 *Crucially, all oversampling is performed strictly **after** the train-test split to ensure scientific validity and prevent data leakage.*
 
