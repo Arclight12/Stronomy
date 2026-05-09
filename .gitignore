@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data directories (ignore raw and processed datasets)
+data/raw/*
+data/processed/*
+data/balanced_versions/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/balanced_versions/.gitkeep
+
+# Models and results
+models/*
+!models/.gitkeep
+results/*/*
+!results/figures/baseline/.gitkeep
+!results/figures/member1/.gitkeep
+!results/figures/member2/.gitkeep
+!results/figures/member3/.gitkeep
+!results/metrics/.gitkeep
+!results/confusion_matrices/.gitkeep
+!results/shap/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# MacOS
+.DS_Store

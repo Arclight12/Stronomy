@@ -1,0 +1,15 @@
+base_features:
+  - u
+  - g
+  - r
+  - i
+  - z
+
+color_indices:
+  - u_g
+  - g_r
+  - r_i
+  - i_z
+
+optional_features:
+  - redshift
